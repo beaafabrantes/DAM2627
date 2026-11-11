@@ -1,0 +1,119 @@
+.cabecalho {
+  background-color: #111320;
+  border-bottom: 1px solid #292c40;
+}
+
+.cabecalho-conteudo {
+  width: min(1200px, 100%);
+  min-height: 88px;
+  margin: 0 auto;
+  padding: 20px 24px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+/* Nome da aplicação */
+.logotipo {
+  color: #f5f5fa;
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  text-decoration: none;
+}
+
+.logotipo span {
+  color: #b49aff;
+}
+
+/* Navegação */
+.navegacao {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.navegacao-link {
+  padding: 8px 0;
+  color: #c4c7d6;
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+
+  transition: color 0.2s ease;
+}
+
+.navegacao-link:hover {
+  color: #ffffff;
+}
+
+/* Link com aparência de botão */
+.botao-adicionar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  padding: 12px 20px;
+  border-radius: 10px;
+
+  background-color: #7950df;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+
+  transition: background-color 0.2s ease;
+}
+
+.botao-adicionar span {
+  font-size: 22px;
+  line-height: 1;
+}
+
+.botao-adicionar:hover {
+  background-color: #6840c7;
+}
+
+.cabecalho a:focus-visible {
+  outline: 3px solid #c4b5fd;
+  outline-offset: 5px;
+}
+
+/* Adaptação a ecrãs pequenos */
+@media (max-width: 640px) {
+  .cabecalho-conteudo {
+    flex-wrap: wrap;
+    gap: 18px;
+    padding: 18px 20px;
+  }
+
+  .logotipo {
+    font-size: 25px;
+  }
+
+  .botao-adicionar {
+    margin-left: auto;
+    padding: 10px 14px;
+    font-size: 13px;
+  }
+
+  .navegacao {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 360px) {
+  .cabecalho-conteudo {
+    justify-content: center;
+  }
+
+  .botao-adicionar {
+    margin-left: 0;
+  }
+}
