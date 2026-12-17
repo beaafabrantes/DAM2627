@@ -1,0 +1,133 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #15151d;
+  color: #f5f5f5;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 45px 20px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 42px;
+  margin-bottom: 30px;
+}
+
+h1 span {
+  color: #a78bfa;
+}
+
+.formulario {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 12px;
+  border: 1px solid #393747;
+  border-radius: 8px;
+  background: #22212c;
+  color: white;
+  font-size: 14px;
+}
+
+input:focus {
+  outline: 1px solid #9b7aea;
+}
+
+button {
+  padding: 11px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+.adicionar {
+  background: #805ad5;
+  color: white;
+}
+
+.total {
+  display: inline-block;
+  padding: 10px 25px;
+  margin: 10px 0 25px;
+  background: #292338;
+  color: #c4b5fd;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.lista {
+  list-style: none;
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.lista li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 18px;
+  margin-bottom: 10px;
+  background: #22212c;
+  border: 1px solid #343141;
+  border-radius: 10px;
+}
+
+.nome {
+  flex: 1;
+  text-align: left;
+}
+
+.preco {
+  min-width: 90px;
+  text-align: right;
+}
+
+.acoes {
+  display: flex;
+  gap: 8px;
+}
+
+.aumentar {
+  background: #49366c;
+  color: #d6bcff;
+}
+
+.eliminar {
+  background: #512b35;
+  color: #ff9aab;
+}
+
+@media (max-width: 550px) {
+  .lista li {
+    flex-wrap: wrap;
+  }
+
+  .acoes {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+}
